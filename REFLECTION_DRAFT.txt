@@ -1,0 +1,9 @@
+
+
+My client for this project is Rebecca Bridal, owned by Nabalekera Barbra and located in Masaka City. I designed a four-page website to help visitors understand the business and contact the owner. The pages are Home, About, Services and Contact. The navigation links are available on every page so visitors can move around the website easily.
+
+The website uses cream, rose and wine colours to create a bridal appearance. I used a shared CSS file so that the design remains consistent across all pages. The layout changes on smaller screens using a CSS media query. I added alternative text to photographs so that visitors who cannot see the images can understand their content.
+
+The bridal style helper on the Services page is an interactive feature. A visitor selects a preferred style and JavaScript displays a suggestion. The contact form prepares a WhatsApp message addressed to the business number, allowing the visitor to review and send the message.
+
+
